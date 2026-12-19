@@ -1,0 +1,31 @@
+{
+  "source": "unconfigured",
+  "camera_id": "",
+  "camera_matrix": [],
+  "distortion": [],
+  "image_size": [3840, 2160],
+  "camera_rotation_in_tcp": [],
+  "expected_tcp_offset": [],
+  "ring_radius_mm": null,
+  "ellipse_endpoint": "/api/usb_hole_ellipse_refine",
+  "base_ellipse_endpoint": null,
+  "base_ring_radius_mm": null,
+  "scheme": "pose",
+  "camera_to_magnet_offset_tcp_mm": [],
+  "tool_approach_axis_tcp": [],
+  "pickup_observe_z_mm": null,
+  "virtual_initial_tilt_deg": [0.0, 0.0],
+  "control": {},
+  "focus_learning": null,
+  "xy_learning": {
+    "mode": "online",
+    "forgetting": 0.99,
+    "initial_covariance": 25.0,
+    "min_motion_mm": 0.05,
+    "max_pair_motion_mm": 1.2,
+    "min_pixel_motion_px": 2.0
+  },
+  "xy_probe_mm": 0.5,
+  "samples": 3,
+  "settle_s": 0.2
+}
